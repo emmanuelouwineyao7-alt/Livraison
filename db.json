@@ -110,7 +110,7 @@
   "services": [
     {
       "id": "1",
-      "name": "Services de base", 
+      "name": "Services de base",
       "description": "Ce service est composé de 3 type de livraison : les Livraisons standard, les Livraisons express et les Livraisons programmée.",
       "type": "- Livraison standard : acheminement des colis ou repas dans un délai normal (souvent 24–72h pour colis, ou quelques heures pour repas).",
       "type1": "- Livraison express : service rapide, parfois en quelques heures ou le jour même.",
@@ -119,7 +119,7 @@
     {
       "id": "2",
       "name": "Services spécialisée",
-      "description":"Ce service est composé de 4 type de livraison : les Livraisons de repas, les Livraisons de course et épicerie, les Livraisons programmée, les Livraisons de colis e-commerce et les Livraison de documents",
+      "description": "Ce service est composé de 4 type de livraison : les Livraisons de repas, les Livraisons de course et épicerie, les Livraisons programmée, les Livraisons de colis e-commerce et les Livraison de documents",
       "type": "- Livraison de repas : partenariat avec restaurants, fast-foods, traiteurs.",
       "type1": "- Courses et épicerie : livraison de produits alimentaires et ménagers depuis supermarchés.",
       "type2": "- Livraison de colis e-commerce : transport des commandes en ligne vers les clients.",
